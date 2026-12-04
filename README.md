@@ -2,9 +2,9 @@
 
 > 🌐 **Idioma:** [English](docs/en/README.md) | **Español** · 📖 [Arquitectura Técnica](./ARCHITECTURE.md) · 🗺️ [Mapa de Archivos](./FILE_MAP.md) · 📄 [Licencia (MIT)](../../LICENSE)
 
-![Cliente IdeaLinux ejecutándose de forma nativa en Fedora GNOME Wayland](../../assets/Image2.png)
+![Cliente IdeaLinux ejecutándose de forma nativa en Fedora GNOME Wayland](/assets/Image2.png)
 
-![Lanzadores de IdeaShare e IdeaShare Key en Fedora GNOME](../../assets/Image1.png)
+![Lanzadores de IdeaShare e IdeaShare Key en Fedora GNOME](/assets/Image1.png)
 
 > [!WARNING]
 > Este proyecto ha sido creado con el apoyo de herramientas de Inteligencia Artificial Generativa, ya que fue construido para no depender de otros sistemas operativos como Windows. Puedes utilizarlo para tu uso personal; sin embargo, no me hago responsable de los daños causados ni de otras responsabilidades derivadas de su uso.
