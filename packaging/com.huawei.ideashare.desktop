@@ -1,0 +1,12 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=IdeaShare
+GenericName=Huawei Wireless Projection
+Comment=Wireless screen sharing via Projection Code (Huawei IdeaHub / IdeaShare)
+Exec=/opt/apps/com.huawei.ideashare/files/bin/ideashare.sh %u
+Icon=com.huawei.ideashare
+Terminal=false
+Type=Application
+Categories=AudioVideo;Network;Utility;
+StartupNotify=true
+MimeType=x-scheme-handler/ideashare;

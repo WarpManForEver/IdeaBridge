@@ -1,0 +1,4 @@
+SUBSYSTEM=="usb", ATTR{idVendor}=="12d1", ATTR{idProduct}=="f001", MODE="0666", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="12d1", ATTRS{idProduct}=="f001", MODE="0666", TAG+="uaccess"
+
+KERNEL=="uinput", MODE="0660", GROUP="input", TAG+="uaccess"

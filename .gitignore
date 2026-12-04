@@ -1,0 +1,52 @@
+# Logs, telemetry, and runtime dumps
+*.log
+*.log.*
+*telemetry*
+logs/
+*.dmp
+*.dump
+core.*
+
+# Proprietary vendor packages and archives (user must supply locally from Huawei)
+*.deb
+*.rpm
+*.AppImage
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.tar.zst
+*.zip
+
+# Optional local vendor staging directories
+vendor/
+huawei_binaries/
+upstream/
+
+# Build outputs, staged roots, and compiled artifacts
+dist/
+rpms/
+.rpmbuild/
+.build_tmp/
+build/
+*.o
+*.a
+*.so
+*.so.*
+__pycache__/
+*.pyc
+*.pyo
+
+# Screenshots and proprietary icons/logos (keep only README covers under assets/)
+Captura*.png
+*.png
+*.svg
+*.ico
+*.xpm
+!assets/
+!assets/*.png
+
+# Temporary and editor backup files
+*.tmp
+*.bak
+*.orig
+*~

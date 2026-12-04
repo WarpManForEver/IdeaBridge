@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>Huawei IdeaShare</short>
+  <description>Huawei IdeaShare wireless projection control, LAN discovery, multicast mirror, and mDNS.</description>
+  <port protocol="tcp" port="4999"/>
+  <port protocol="tcp" port="1444"/>
+  <port protocol="udp" port="13333"/>
+  <port protocol="udp" port="51003"/>
+  <port protocol="udp" port="5353"/>
+  <protocol value="igmp"/>
+</service>

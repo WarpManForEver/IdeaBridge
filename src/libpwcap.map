@@ -1,0 +1,26 @@
+PWCAP_1.0 {
+    global:
+        XShmGetImage;
+        XGetImage;
+        XShmDetach;
+        XCloseDisplay;
+    local:
+        *;
+};
+
+GLIBC_2.2.5 {
+    global:
+        setsockopt;
+};
+
+GLIBCXX_3.4.11 {
+    global:
+        _ZSt14__once_functor;
+        __once_proxy;
+};
+
+GLIBCXX_3.4.12 {
+    global:
+        _ZSt16__get_once_mutexv;
+        _ZSt27__set_once_functor_lock_ptrPSt11unique_lockISt5mutexE;
+} GLIBCXX_3.4.11;

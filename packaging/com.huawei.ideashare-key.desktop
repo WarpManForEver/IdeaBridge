@@ -1,0 +1,11 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=IdeaShare Key
+GenericName=Huawei IdeaShare Key USB Transmitter
+Comment=Project screen via Huawei IdeaShare Key USB transmitter dongle (12d1:f001)
+Exec=/opt/apps/com.huawei.ideashare/key/bin/ideashare-key.sh
+Icon=com.huawei.ideashare
+Terminal=true
+Type=Application
+Categories=AudioVideo;Network;Utility;
+StartupNotify=true
