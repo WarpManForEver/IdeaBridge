@@ -93,10 +93,6 @@ sudo ./install-fedora.sh
 
 ### 3. Run IdeaBridge
 ```bash
-ideashare                    # GUI client (Projection Code, LAN & Ultrasonic discovery)
-ideashare-key                # Interactive IdeaShare Key USB dongle transmitter
-ideashare-key --check-usb    # Verify 12d1:f001 HID presence & permissions (0=OK, 1=missing/no access)
-ideashare-key --daemon       # Run IdeaShare Key in background
 ideashare-diag               # Run full system, GPU, PipeWire & network diagnostics
 ```
 
