@@ -91,12 +91,8 @@ sudo ./install-fedora.sh
 - **Firewall (`firewalld`):** Habilita `4999/tcp`, `1444/tcp`, `13333/udp`, `51003/udp`, `5353/udp` e `igmp`. Puedes aplicarlo con `sudo ideashare-diag --fix-firewall`.
 - **Códecs VA-API / NVENC (Opcional):** Para habilitar aceleración hardware en otras apps Fedora, puedes instalar `mesa-va-drivers-freeworld` / `nvidia-vaapi-driver` desde RPM Fusion.
 
-### 3. Ejecución
+### 3. Comandos de Ejecución
 ```bash
-ideashare                    # Cliente gráfico por Código de Proyección, LAN y Ultrasonido
-ideashare-key                # Dongle USB IdeaShare Key (modo interactivo)
-ideashare-key --check-usb    # Verifica presencia física 12d1:f001 y permisos HID (0=OK, 1=ausente/sin permisos)
-ideashare-key --daemon       # Modo en segundo plano
 ideashare-diag               # Diagnóstico integral del sistema, GPU, audio y red
 ```
 
