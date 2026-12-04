@@ -91,7 +91,7 @@ sudo ./install-fedora.sh
 - **Firewall (`firewalld`):** Opens `4999/tcp`, `1444/tcp`, `13333/udp`, `51003/udp`, `5353/udp`, and `igmp`. Run `sudo ideashare-diag --fix-firewall` if needed.
 - **Optional System Codecs:** For hardware VA-API/NVENC in other system apps, install `mesa-va-drivers-freeworld` / `nvidia-vaapi-driver` from RPM Fusion.
 
-### 3. Run IdeaBridge
+### 3. Run IdeaBridge Diagnostics
 ```bash
 ideashare-diag               # Run full system, GPU, PipeWire & network diagnostics
 ```
