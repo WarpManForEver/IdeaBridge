@@ -1,8 +1,8 @@
-# IdeaLinux
+# IdeaBridge
 
 > 🌐 **Idioma:** [English](docs/en/README.md) | **Español** · 📖 [Arquitectura Técnica](./ARCHITECTURE.md) · 🗺️ [Mapa de Archivos](./FILE_MAP.md) · 📄 [Licencia (MIT)](../../LICENSE)
 
-![Cliente IdeaLinux ejecutándose de forma nativa en Fedora GNOME Wayland](/assets/Image2.png)
+![Cliente IdeaBridge ejecutándose de forma nativa en Fedora GNOME Wayland](/assets/Image2.png)
 
 ![Lanzadores de IdeaShare e IdeaShare Key en Fedora GNOME](/assets/Image1.png)
 
@@ -13,7 +13,7 @@
 
 ---
 
-**IdeaLinux** es una capa de compatibilidad comunitaria independiente y cadena de empaquetado para **Fedora Linux (`x86_64`)** que permite ejecutar de forma nativa los clientes oficiales **Huawei IdeaShare** (`v7.06.1.83`) y **Huawei IdeaShare Key** (`v7.06.1.03`) en escritorios **Wayland + PipeWire**, sesiones **X11** y portátiles con GPU híbrida **AMD + NVIDIA**.
+**IdeaBridge** es una capa de compatibilidad comunitaria independiente y cadena de empaquetado para **Fedora Linux (`x86_64`)** que permite ejecutar de forma nativa los clientes oficiales **Huawei IdeaShare** (`v7.06.1.83`) y **Huawei IdeaShare Key** (`v7.06.1.03`) en escritorios **Wayland + PipeWire**, sesiones **X11** y portátiles con GPU híbrida **AMD + NVIDIA**.
 
 > **Aviso importante:** Este repositorio contiene **únicamente shims de compatibilidad originales, herramientas de parcheo ELF, definiciones de empaquetado y documentación**. No incluye ni redistribuye binarios, librerías, iconos, archivos XML internos del SDK ni instaladores `.deb` propietarios de Huawei.
 
@@ -118,4 +118,4 @@ Todo el código fuente original, shims, scripts, archivos de empaquetado y docum
 
 ## Aviso Legal y Uso Nominativo de Marcas
 
-**IdeaLinux** es un proyecto comunitario independiente desarrollado exclusivamente con fines de interoperabilidad en Fedora Linux. **No está afiliado, respaldado, patrocinado ni soportado oficialmente por Huawei Technologies Co., Ltd.** Toda mención a marcas y nombres de productos ("Huawei", "IdeaShare", "IdeaHub", "IdeaShare Key") es estrictamente nominativa para identificar compatibilidad técnica. Ningún software propietario, binario, librería ni recurso gráfico de Huawei forma parte ni se redistribuye en este repositorio; el usuario debe obtener el software oficial directamente a través de los canales oficiales de Huawei.
+**IdeaBridge** es un proyecto comunitario independiente desarrollado exclusivamente con fines de interoperabilidad en Fedora Linux. **No está afiliado, respaldado, patrocinado ni soportado oficialmente por Huawei Technologies Co., Ltd.** Toda mención a marcas y nombres de productos ("Huawei", "IdeaShare", "IdeaHub", "IdeaShare Key") es estrictamente nominativa para identificar compatibilidad técnica. Ningún software propietario, binario, librería ni recurso gráfico de Huawei forma parte ni se redistribuye en este repositorio; el usuario debe obtener el software oficial directamente a través de los canales oficiales de Huawei.
