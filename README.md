@@ -1,6 +1,6 @@
 # IdeaLinux
 
-> 🌐 **Idioma:** [English](../en/README.md) | **Español** · 📖 [Arquitectura Técnica](./ARCHITECTURE.md) · 🗺️ [Mapa de Archivos](./FILE_MAP.md) · 📄 [Licencia (MIT)](../../LICENSE)
+> 🌐 **Idioma:** [English](docs/en/README.md) | **Español** · 📖 [Arquitectura Técnica](./ARCHITECTURE.md) · 🗺️ [Mapa de Archivos](./FILE_MAP.md) · 📄 [Licencia (MIT)](../../LICENSE)
 
 ![Cliente IdeaLinux ejecutándose de forma nativa en Fedora GNOME Wayland](../../assets/Image2.png)
 
