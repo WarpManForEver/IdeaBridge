@@ -1,8 +1,8 @@
-# IdeaLinux
+# IdeaBridge
 
 > 🌐 **Language:** **English** | [Español](../es/README.md) · 📖 [Technical Architecture](./ARCHITECTURE.md) · 🗺️ [File Map](./FILE_MAP.md) · 📄 [License (MIT)](../../LICENSE)
 
-![IdeaLinux client running natively on Fedora GNOME Wayland](../../assets/Image2.png)
+![IdeaBridge client running natively on Fedora GNOME Wayland](../../assets/Image2.png)
 
 ![IdeaShare and IdeaShare Key launchers in Fedora GNOME](../../assets/Image1.png)
 
@@ -13,7 +13,7 @@
 
 ---
 
-**IdeaLinux** is an independent, open-source community compatibility layer and Fedora packaging toolchain enabling users to run the official **Huawei IdeaShare** (`v7.06.1.83`) and **Huawei IdeaShare Key** (`v7.06.1.03`) clients natively on **Fedora Linux (`x86_64`)** across **Wayland + PipeWire**, **X11**, and hybrid **AMD + NVIDIA** laptops.
+**IdeaBridge** is an independent, open-source community compatibility layer and Fedora packaging toolchain enabling users to run the official **Huawei IdeaShare** (`v7.06.1.83`) and **Huawei IdeaShare Key** (`v7.06.1.03`) clients natively on **Fedora Linux (`x86_64`)** across **Wayland + PipeWire**, **X11**, and hybrid **AMD + NVIDIA** laptops.
 
 > **Important:** This repository contains **only original compatibility shims, ELF patching tools, packaging definitions, and documentation**. It does **not** include or redistribute any proprietary Huawei binaries, libraries, icons, XML SDK configs, or `.deb` installers.
 
@@ -91,7 +91,7 @@ sudo ./install-fedora.sh
 - **Firewall (`firewalld`):** Opens `4999/tcp`, `1444/tcp`, `13333/udp`, `51003/udp`, `5353/udp`, and `igmp`. Run `sudo ideashare-diag --fix-firewall` if needed.
 - **Optional System Codecs:** For hardware VA-API/NVENC in other system apps, install `mesa-va-drivers-freeworld` / `nvidia-vaapi-driver` from RPM Fusion.
 
-### 3. Run IdeaLinux
+### 3. Run IdeaBridge
 ```bash
 ideashare                    # GUI client (Projection Code, LAN & Ultrasonic discovery)
 ideashare-key                # Interactive IdeaShare Key USB dongle transmitter
@@ -118,4 +118,4 @@ All original source code, shims, scripts, packaging files, and documentation in 
 
 ## Legal & Trademark Disclaimer
 
-**IdeaLinux** is an independent, community-developed compatibility project created solely for Fedora Linux interoperability. It is **not affiliated with, endorsed by, sponsored by, or supported by Huawei Technologies Co., Ltd.** References to third-party marks ("Huawei", "IdeaShare", "IdeaHub", "IdeaShare Key") are strictly nominative to identify compatibility. No proprietary Huawei software, binaries, libraries, or icons are included or redistributed here; users must obtain official packages directly from Huawei.
+**IdeaBridge** is an independent, community-developed compatibility project created solely for Fedora Linux interoperability. It is **not affiliated with, endorsed by, sponsored by, or supported by Huawei Technologies Co., Ltd.** References to third-party marks ("Huawei", "IdeaShare", "IdeaHub", "IdeaShare Key") are strictly nominative to identify compatibility. No proprietary Huawei software, binaries, libraries, or icons are included or redistributed here; users must obtain official packages directly from Huawei.
