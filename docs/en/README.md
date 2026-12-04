@@ -49,7 +49,6 @@
 2. **Official Huawei Packages (Downloaded directly by you from Huawei's official website):**
    - `com.huawei.ideashare_7.06.1.83_amd64.deb` (Official IdeaShare Linux client)
    - `uos_x86_64.deb` (Official `7.06.1.03` package providing the IdeaShare Key SDK)
-   > Proprietary vendor archives are **not** included here. Store them outside the repo or in a `.gitignore`-excluded directory (`../` or `vendor/`).
 3. **Fedora Build & Runtime Packages:**
 
 ```bash
