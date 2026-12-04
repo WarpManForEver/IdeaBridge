@@ -48,8 +48,7 @@
 1. **Fedora Linux (`x86_64`)** con Wayland (`xdg-desktop-portal` + PipeWire) o X11.
 2. **Paquetes oficiales descargados directamente por el usuario desde el sitio web oficial de Huawei:**
    - `com.huawei.ideashare_7.06.1.83_amd64.deb` (Cliente oficial IdeaShare Linux)
-   - `uos_x86_64.deb` (Paquete oficial con el SDK `7.06.1.03`, necesario si usas la llave USB Key)
-   > Estos instaladores propietarios **no** se redistribuyen en este repositorio. Guárdalos en una ubicación local fuera del repo o en una carpeta ignorada por `.gitignore` (`../` o `vendor/`).
+   - `uos_x86_64.deb` (Paquete oficial con el SDK `7.06.1.03`, necesario si usas la llave USB Key.
 3. **Dependencias de compilación y ejecución en Fedora:**
 
 ```bash
